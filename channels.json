@@ -1,1 +1,813 @@
-[{"name": "DW News", "group": "أخبار", "playlist": "playlists/dw-news.m3u", "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"}, {"name": "Red Bull TV", "group": "رياضة", "playlist": "playlists/redbull-tv.m3u", "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"}, {"name": "ثمانية", "group": "رياضة — بث رسمي خارجي", "playlist": "playlists/thmanyah.m3u", "url": "https://app.thmanyah.com/", "type": "external", "note": "البث الرسمي المجاني داخل تطبيق/موقع ثمانية — يفتح الموقع الرسمي (قد يتطلب تسجيل دخول مجاني)"}]
+[
+ {
+  "name": "Red Bull TV",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/red-bull-tv.m3u",
+  "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+  "verified": true
+ },
+ {
+  "name": "beIN SPORTS XTRA",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/bein-sports-xtra.m3u",
+  "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "ثمانية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/thmanyah.m3u",
+  "url": "https://app.thmanyah.com/",
+  "type": "external",
+  "note": "البث الرسمي المجاني داخل تطبيق/موقع ثمانية — يفتح الموقع الرسمي (قد يتطلب تسجيل دخول مجاني)",
+  "verified": true
+ },
+ {
+  "name": "beIN SPORTS XTRA Español",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/bein-sports-xtra-espanol.m3u",
+  "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Fubo Sports Network",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/fubo-sports-network.m3u",
+  "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
+  "verified": true
+ },
+ {
+  "name": "FIFA+",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/fifa.m3u",
+  "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "PGA Tour",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/pga-tour.m3u",
+  "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "ACC Digital Network",
+  "group": "رياضية",
+  "categories": [
+   "رياضية"
+  ],
+  "playlist": "playlists/acc-digital-network.m3u",
+  "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الكويت الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch08.m3u",
+  "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+  "verified": true
+ },
+ {
+  "name": "عُمان الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch09.m3u",
+  "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "البحرين الرياضية 1",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch10.m3u",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "البحرين الرياضية 2",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch11.m3u",
+  "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الأردن الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch12.m3u",
+  "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+  "verified": true
+ },
+ {
+  "name": "العراقية الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch13.m3u",
+  "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+  "verified": true
+ },
+ {
+  "name": "دبي الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch14.m3u",
+  "url": "https://dmitnthvll.cdn.mangomolo.com/dubaisports/smil:dubaisports.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "أبوظبي الرياضية",
+  "group": "رياضية",
+  "categories": [
+   "رياضية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch15.m3u",
+  "url": "https://admdn1.cdn.mangomolo.com/adsports1/smil:adsports1.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "DW News",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/dw-news.m3u",
+  "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الجزيرة",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch17.m3u",
+  "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الجزيرة مباشر",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch18.m3u",
+  "url": "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "العربية",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch19.m3u",
+  "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الحدث",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch20.m3u",
+  "url": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "سكاي نيوز عربية",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch21.m3u",
+  "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الشرق للأخبار",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch22.m3u",
+  "url": "https://live-news.asharq.com/asharq.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الميادين",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch23.m3u",
+  "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "فرانس 24 عربي",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/ch24.m3u",
+  "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_web.m3u8",
+  "verified": false
+ },
+ {
+  "name": "France 24 English",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/france-24-english.m3u",
+  "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8",
+  "verified": false
+ },
+ {
+  "name": "TRT عربي",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/trt.m3u",
+  "url": "https://tv-trtarabi.live.trt.com.tr/master.m3u8",
+  "verified": false
+ },
+ {
+  "name": "TRT World",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/trt-world.m3u",
+  "url": "https://tv-trtworld.live.trt.com.tr/master.m3u8",
+  "verified": false
+ },
+ {
+  "name": "Al Jazeera English",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/al-jazeera-english.m3u",
+  "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+  "verified": false
+ },
+ {
+  "name": "BBC News",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/bbc-news.m3u",
+  "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
+  "verified": true
+ },
+ {
+  "name": "ABC News Live",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/abc-news-live.m3u",
+  "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+  "verified": true
+ },
+ {
+  "name": "CGTN",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/cgtn.m3u",
+  "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Bloomberg TV",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/bloomberg-tv.m3u",
+  "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
+  "verified": true
+ },
+ {
+  "name": "RT Arabic",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية",
+   "عربية"
+  ],
+  "playlist": "playlists/rt-arabic.m3u",
+  "url": "https://rt-arb.rttv.com/live/rtarab/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "WION",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/wion.m3u",
+  "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Arirang TV",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/arirang-tv.m3u",
+  "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Euronews English",
+  "group": "إخبارية",
+  "categories": [
+   "إخبارية"
+  ],
+  "playlist": "playlists/euronews-english.m3u",
+  "url": "https://euronews-euronews-english-1-fr.samsung.wurl.tv/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "MBC مصر",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/mbc.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC مصر 2",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-2.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC 1 مصر",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-1.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC العراق",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-2-2.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC 5",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-5.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "SBC",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/sbc.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "تلفزيون دبي",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch43.m3u",
+  "url": "https://dmitnthvll.cdn.mangomolo.com/dubaitv/smil:dubaitv.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "Dubai One",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/dubai-one.m3u",
+  "url": "https://dmitnthvll.cdn.mangomolo.com/dubaione/smil:dubaione.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "سما دبي",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch45.m3u",
+  "url": "https://dmitnthvll.cdn.mangomolo.com/samaidubai/smil:samaidubai.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "أبوظبي TV",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch46.m3u",
+  "url": "https://admdn1.cdn.mangomolo.com/adtv/smil:adtv.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "الإمارات",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch47.m3u",
+  "url": "https://admdn1.cdn.mangomolo.com/alemarat/smil:alemarat.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "الكويت الأولى",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch48.m3u",
+  "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+  "verified": true
+ },
+ {
+  "name": "ليبيا الوطنية",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch49.m3u",
+  "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "تلفزيون السودان",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch50.m3u",
+  "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الوطنية 1 تونس",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch51.m3u",
+  "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الوطنية 2 تونس",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch52.m3u",
+  "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "قناة القرآن الكريم",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch53.m3u",
+  "url": "https://win.holol.com/live/quran/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "قناة السنة النبوية",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch54.m3u",
+  "url": "https://win.holol.com/live/sunnah/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "الشرق الوثائقية",
+  "group": "عربية",
+  "categories": [
+   "عربية"
+  ],
+  "playlist": "playlists/ch55.m3u",
+  "url": "https://live-documentary.asharq.com/asharq.m3u8",
+  "verified": true
+ },
+ {
+  "name": "كوجي TV",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/ch56.m3u",
+  "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "أطفال ومواهب",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/ch57.m3u",
+  "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "طه TV",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/ch58.m3u",
+  "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC 3",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-3.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "سبيستون",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/ch60.m3u",
+  "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+  "verified": true
+ },
+ {
+  "name": "ماجد",
+  "group": "كرتون",
+  "categories": [
+   "كرتون",
+   "عربية"
+  ],
+  "playlist": "playlists/ch61.m3u",
+  "url": "https://admdn1.cdn.mangomolo.com/majid/smil:majid.stream.smil/playlist.m3u8",
+  "verified": false
+ },
+ {
+  "name": "PBS KIDS",
+  "group": "كرتون",
+  "categories": [
+   "كرتون"
+  ],
+  "playlist": "playlists/pbs-kids.m3u",
+  "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Baby Shark TV",
+  "group": "كرتون",
+  "categories": [
+   "كرتون"
+  ],
+  "playlist": "playlists/baby-shark-tv.m3u",
+  "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "BabyFirst",
+  "group": "كرتون",
+  "categories": [
+   "كرتون"
+  ],
+  "playlist": "playlists/babyfirst.m3u",
+  "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Kartoon Channel",
+  "group": "كرتون",
+  "categories": [
+   "كرتون"
+  ],
+  "playlist": "playlists/kartoon-channel.m3u",
+  "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Moonbug Kids",
+  "group": "كرتون",
+  "categories": [
+   "كرتون"
+  ],
+  "playlist": "playlists/moonbug-kids.m3u",
+  "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "روتانا سينما",
+  "group": "أفلام",
+  "categories": [
+   "أفلام",
+   "عربية"
+  ],
+  "playlist": "playlists/ch67.m3u",
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "روتانا كلاسيك",
+  "group": "أفلام",
+  "categories": [
+   "أفلام",
+   "عربية"
+  ],
+  "playlist": "playlists/ch68.m3u",
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "أفلام",
+  "group": "أفلام",
+  "categories": [
+   "أفلام",
+   "عربية"
+  ],
+  "playlist": "playlists/ch69.m3u",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Movies Action",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/movies-action.m3u",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Movies Thriller",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/movies-thriller.m3u",
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MBC Bollywood",
+  "group": "أفلام",
+  "categories": [
+   "أفلام",
+   "عربية"
+  ],
+  "playlist": "playlists/mbc-bollywood.m3u",
+  "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+  "verified": true
+ },
+ {
+  "name": "DUST",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/dust.m3u",
+  "url": "https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Gravitas Movies",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/gravitas-movies.m3u",
+  "url": "https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8",
+  "verified": true
+ },
+ {
+  "name": "MovieSphere",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/moviesphere.m3u",
+  "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "Cinevault 80s",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/cinevault-80s.m3u",
+  "url": "https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8",
+  "verified": true
+ },
+ {
+  "name": "B4U Movies",
+  "group": "أفلام",
+  "categories": [
+   "أفلام"
+  ],
+  "playlist": "playlists/b4u-movies.m3u",
+  "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8",
+  "verified": true
+ }
+]

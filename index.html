@@ -3,71 +3,215 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بث مباشر مجاني</title>
+<title>تبيان لايف — Tibyan Live | بث مباشر مجاني</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#0b0f17;color:#eef2f7}
-header{padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
-h1{font-size:22px;margin:0}.live{color:#ff4757;font-weight:700}
-main{display:grid;grid-template-columns:300px 1fr;gap:16px;padding:0 22px 22px}
-@media(max-width:800px){main{grid-template-columns:1fr}}
-.channels{display:flex;flex-direction:column;gap:10px}
-.ch{background:#151c29;border:1px solid #24304a;border-radius:14px;padding:14px;cursor:pointer;text-align:right;color:inherit}
-.ch:hover,.ch.active{border-color:#3b82f6;background:#182238}
-.ch b{display:block;font-size:17px}.ch span{color:#93a4bd;font-size:13px}
-.player{background:#000;border-radius:16px;overflow:hidden}
-video{width:100%;aspect-ratio:16/9;display:block;background:#000}
-.now{padding:12px 16px;background:#151c29;font-weight:700}
-.note{padding:0 22px 22px;color:#93a4bd;font-size:14px}
+*{box-sizing:border-box}
+body{margin:0;background:#141414;color:#fff;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif}
+a{color:#e50914}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:26px;padding:14px 4%;
+ background:linear-gradient(180deg,rgba(0,0,0,.92),rgba(20,20,20,.75));backdrop-filter:blur(6px)}
+.logo{font-size:30px;font-weight:900;letter-spacing:.5px;color:#e50914;white-space:nowrap}
+.logo small{display:block;font-size:11px;letter-spacing:4px;color:#fff;font-weight:700}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav button{background:transparent;border:0;color:#e5e5e5;font-size:15px;font-weight:600;cursor:pointer;padding:7px 13px;border-radius:20px}
+nav button:hover{color:#fff;background:#262626}
+nav button.active{background:#e50914;color:#fff}
+.search{margin-inline-start:auto;background:#000;border:1px solid #555;color:#fff;border-radius:4px;padding:8px 12px;font-size:14px;min-width:170px}
+.hero{position:relative;background:#000}
+video{width:100%;max-height:72vh;aspect-ratio:16/9;display:block;background:#000}
+.hero-bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 4%;background:linear-gradient(180deg,#000,#141414)}
+.now{font-size:20px;font-weight:800}
+.now .cat{color:#b3b3b3;font-size:14px;font-weight:600;margin-inline-start:8px}
+.live-badge{background:#e50914;color:#fff;font-size:12px;font-weight:800;padding:3px 9px;border-radius:3px}
+.controls{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.controls label{color:#b3b3b3;font-size:14px;font-weight:600}
+select{background:#000;color:#fff;border:1px solid #555;border-radius:4px;padding:8px 10px;font-size:14px;cursor:pointer}
+.quality-now{color:#46d369;font-size:13px;font-weight:700;min-width:70px}
+.error{display:none;margin:0 4% 10px;background:#3a0d10;border:1px solid #e50914;color:#ffb3b8;border-radius:6px;padding:12px 16px;font-size:15px}
+.row{padding:10px 0 4px}
+.row h2{font-size:21px;margin:14px 4% 10px;font-weight:800}
+.row h2 span{color:#808080;font-size:14px;font-weight:600}
+.cards{display:flex;gap:10px;overflow-x:auto;padding:6px 4% 18px;scrollbar-width:thin;scrollbar-color:#e50914 #1f1f1f}
+.cards::-webkit-scrollbar{height:8px}.cards::-webkit-scrollbar-thumb{background:#e50914;border-radius:4px}
+.card{flex:0 0 220px;height:128px;border:0;border-radius:8px;cursor:pointer;color:#fff;text-align:right;
+ padding:14px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;
+ transition:transform .25s ease,box-shadow .25s ease;font-family:inherit}
+.card:hover{transform:scale(1.07);z-index:2;box-shadow:0 14px 34px rgba(0,0,0,.75)}
+.card.active{outline:3px solid #e50914;outline-offset:-3px}
+.card .big{position:absolute;top:8px;inset-inline-start:14px;font-size:52px;font-weight:900;opacity:.28;line-height:1}
+.card b{font-size:17px;line-height:1.35;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+.card span{font-size:12.5px;color:#e5e5e5;opacity:.9}
+.card .play{position:absolute;top:12px;inset-inline-end:12px;width:34px;height:34px;border:2px solid #fff;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;font-size:13px;background:rgba(0,0,0,.45)}
+.g-رياضية{background:linear-gradient(135deg,#0b3d2e,#0e7a4f 55%,#12b76a)}
+.g-إخبارية{background:linear-gradient(135deg,#3a0d10,#8f1118 55%,#e50914)}
+.g-عربية{background:linear-gradient(135deg,#2b1055,#5b21b6 55%,#9333ea)}
+.g-كرتون{background:linear-gradient(135deg,#7c2d12,#ea580c 55%,#f59e0b)}
+.g-أفلام{background:linear-gradient(135deg,#082f49,#0369a1 55%,#0ea5e9)}
+.empty{padding:30px 4%;color:#b3b3b3;font-size:16px;display:none}
+footer{padding:26px 4% 40px;color:#808080;font-size:13.5px;line-height:1.9;border-top:1px solid #262626;margin-top:16px}
+@media(max-width:760px){.logo{font-size:23px}.search{min-width:110px}.card{flex-basis:168px;height:108px}.now{font-size:17px}}
 </style>
 </head>
 <body>
-<header><h1>بث مباشر مجاني</h1><span class="live">● LIVE</span></header>
-<main>
-  <div class="channels" id="channels"></div>
-  <div class="player">
-    <video id="video" controls autoplay muted playsinline></video>
+<header>
+  <div class="logo">تبيان لايف<small>TIBYAN LIVE</small></div>
+  <nav id="filters"></nav>
+  <input class="search" id="search" type="search" placeholder="ابحث عن قناة…">
+</header>
+
+<section class="hero">
+  <video id="video" controls autoplay muted playsinline></video>
+  <div class="hero-bar">
+    <span class="live-badge">● LIVE</span>
     <div class="now" id="now">اختر قناة</div>
+    <div class="controls">
+      <label for="quality">الجودة</label>
+      <select id="quality" disabled><option>تلقائي</option></select>
+      <span class="quality-now" id="qualityNow"></span>
+    </div>
   </div>
-</main>
-<p class="note">المشاهدة مجانية، وكل مشاهد يسحب البث مستقلًا من جهازه، فلا تعارض بين المشاهدين مهما اختلفت عناوين IP.</p>
+  <div class="error" id="error"></div>
+</section>
+
+<main id="rows"></main>
+<div class="empty" id="empty">لا توجد قنوات مطابقة لبحثك.</div>
+
+<footer>
+  تبيان لايف — قنوات مجانية بروابط بث عامة رسمية/مفتوحة. المشاهدة مجانية، وكل مشاهد يسحب البث مستقلًا من جهازه فلا تعارض بين المشاهدين مهما اختلفت عناوين IP.
+  بعض القنوات قد تكون مقيدة جغرافيًا من مصدرها؛ جرّب قناة أخرى إن لم تعمل.
+</footer>
+
 <script>
-let hls=null, channels=[];
-async function load(){
-  try{ channels=await (await fetch('channels.json')).json(); }
-  catch(e){ channels=[]; }
-  const box=document.getElementById('channels'); box.innerHTML='';
-  channels.forEach((c,i)=>{
-    const b=document.createElement('button'); b.className='ch';
-    b.innerHTML='<b></b><span></span>';
-    b.querySelector('b').textContent=c.name;
-    b.querySelector('span').textContent=(c.group||'')+(c.note?' — '+c.note:'');
-    b.onclick=()=>play(i); box.appendChild(b);
+const CATS = ['الكل','رياضية','إخبارية','عربية','كرتون','أفلام'];
+let channels = [], hls = null, current = -1, activeCat = 'الكل', query = '';
+
+const $ = id => document.getElementById(id);
+
+function buildFilters(){
+  const nav = $('filters'); nav.innerHTML = '';
+  CATS.forEach(cat => {
+    const b = document.createElement('button');
+    b.textContent = cat;
+    b.className = cat === activeCat ? 'active' : '';
+    b.onclick = () => { activeCat = cat; buildFilters(); render(); };
+    nav.appendChild(b);
   });
-  if(channels.length) play(0);
 }
-function play(i){
-  const c=channels[i], v=document.getElementById('video');
-  document.querySelectorAll('.ch').forEach((e,j)=>e.classList.toggle('active',j===i));
-  if(hls){hls.destroy();hls=null;}
-  if(c.type==='external'){
+
+function card(c, i){
+  const b = document.createElement('button');
+  b.className = 'card g-' + c.group + (i === current ? ' active' : '');
+  b.innerHTML = '<span class="big"></span><span class="play">▶</span><b></b><span class="sub"></span>';
+  b.querySelector('.big').textContent = c.name.replace(/^ال/,'').charAt(0);
+  b.querySelector('b').textContent = c.name;
+  b.querySelector('.sub').textContent = c.categories.join(' • ') + (c.type === 'external' ? ' • بث رسمي خارجي' : '');
+  b.onclick = () => play(i, true);
+  return b;
+}
+
+function render(){
+  const rows = $('rows'); rows.innerHTML = '';
+  const q = query.trim();
+  const match = c => !q || c.name.toLowerCase().includes(q.toLowerCase());
+  const cats = activeCat === 'الكل' ? CATS.slice(1) : [activeCat];
+  let shown = 0;
+  cats.forEach(cat => {
+    const list = channels.map((c,i)=>[c,i]).filter(([c]) => c.categories.includes(cat) && match(c));
+    if(!list.length) return;
+    shown += list.length;
+    const sec = document.createElement('section'); sec.className = 'row';
+    const h = document.createElement('h2');
+    h.innerHTML = cat + ' <span>(' + list.length + ' قناة)</span>';
+    const box = document.createElement('div'); box.className = 'cards';
+    list.forEach(([c,i]) => box.appendChild(card(c,i)));
+    sec.appendChild(h); sec.appendChild(box); rows.appendChild(sec);
+  });
+  $('empty').style.display = shown ? 'none' : 'block';
+}
+
+function setQualityOptions(levels){
+  const sel = $('quality'); sel.innerHTML = '';
+  const auto = document.createElement('option');
+  auto.value = '-1'; auto.textContent = 'تلقائي (حسب النت)';
+  sel.appendChild(auto);
+  levels.map((l,i)=>[l,i])
+    .sort((a,b)=>(b[0].height||0)-(a[0].height||0) || (b[0].bitrate||0)-(a[0].bitrate||0))
+    .forEach(([l,i]) => {
+      const o = document.createElement('option');
+      o.value = i;
+      o.textContent = (l.height ? l.height + 'p' : 'مستوى ' + (i+1)) +
+        (l.bitrate ? ' — ' + (l.bitrate/1000000).toFixed(1) + ' Mbps' : '');
+      sel.appendChild(o);
+    });
+  sel.disabled = levels.length < 2;
+  sel.onchange = () => { if(hls) hls.currentLevel = parseInt(sel.value, 10); };
+}
+
+function showError(msg){
+  const e = $('error'); e.textContent = msg; e.style.display = msg ? 'block' : 'none';
+}
+
+function play(i, scroll){
+  const c = channels[i], v = $('video');
+  current = i; render(); showError('');
+  $('now').innerHTML = '';
+  $('now').appendChild(document.createTextNode(c.name));
+  const cat = document.createElement('span'); cat.className = 'cat';
+  cat.textContent = c.categories.join(' • ');
+  $('now').appendChild(cat);
+  $('qualityNow').textContent = '';
+  if(hls){ hls.destroy(); hls = null; }
+  if(scroll) window.scrollTo({top:0, behavior:'smooth'});
+
+  if(c.type === 'external'){
     v.pause(); v.removeAttribute('src'); v.load();
-    const now=document.getElementById('now'); now.innerHTML='';
-    now.appendChild(document.createTextNode('الآن: '+c.name+' — '+(c.note||'')+' '));
-    const a=document.createElement('a'); a.href=c.url; a.target='_blank'; a.rel='noopener';
-    a.textContent='افتح البث الرسمي المجاني في ثمانية ↗';
-    a.style.color='#3b82f6'; now.appendChild(a);
-    window.open(c.url,'_blank','noopener');
+    setQualityOptions([]);
+    const e = $('error'); e.innerHTML = '';
+    e.appendChild(document.createTextNode((c.note || '') + ' '));
+    const a = document.createElement('a');
+    a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
+    a.textContent = 'افتح البث الرسمي المجاني ↗';
+    e.appendChild(a); e.style.display = 'block';
+    window.open(c.url, '_blank', 'noopener');
     return;
   }
-  document.getElementById('now').textContent='الآن: '+c.name;
+
   if(window.Hls && Hls.isSupported()){
-    hls=new Hls(); hls.loadSource(c.url); hls.attachMedia(v);
-    hls.on(Hls.Events.MANIFEST_PARSED,()=>v.play().catch(()=>{}));
+    hls = new Hls({capLevelToPlayerSize:true});
+    hls.loadSource(c.url); hls.attachMedia(v);
+    hls.on(Hls.Events.MANIFEST_PARSED, (ev, data) => {
+      setQualityOptions(data.levels || hls.levels || []);
+      v.play().catch(()=>{});
+    });
+    hls.on(Hls.Events.LEVEL_SWITCHED, (ev, data) => {
+      const l = hls.levels[data.level];
+      $('qualityNow').textContent = l && l.height ? 'الآن: ' + l.height + 'p' : '';
+    });
+    hls.on(Hls.Events.ERROR, (ev, data) => {
+      if(data.fatal){
+        if(data.type === Hls.ErrorTypes.NETWORK_ERROR) hls.startLoad();
+        else if(data.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError();
+        else showError('تعذّر تشغيل «' + c.name + '» حاليًا — قد يكون البث مقيدًا جغرافيًا من مصدره أو متوقفًا مؤقتًا. جرّب قناة أخرى.');
+      }
+    });
   } else if(v.canPlayType('application/vnd.apple.mpegurl')){
-    v.src=c.url; v.play().catch(()=>{});
+    v.src = c.url; setQualityOptions([]);
+    v.play().catch(()=>{});
+  } else {
+    showError('متصفحك لا يدعم تشغيل HLS.');
   }
 }
+
+async function load(){
+  try{ channels = await (await fetch('channels.json')).json(); }
+  catch(e){ channels = []; }
+  buildFilters(); render();
+  const first = channels.findIndex(c => c.group === 'رياضية' && c.type !== 'external');
+  if(first >= 0) play(first, false);
+}
+$('search').addEventListener('input', e => { query = e.target.value; render(); });
 load();
 </script>
 </body>
