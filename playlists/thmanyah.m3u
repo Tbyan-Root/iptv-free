@@ -1,0 +1,5 @@
+#EXTM3U
+#MUSE-TYPE: external
+#MUSE-NOTE: البث الرسمي المجاني داخل تطبيق/موقع ثمانية — يفتح الموقع الرسمي (قد يتطلب تسجيل دخول مجاني)
+#EXTINF:-1 tvg-name="ثمانية" group-title="رياضة — بث رسمي خارجي",ثمانية
+https://app.thmanyah.com/
