@@ -41,7 +41,7 @@ async function load(){
     const b=document.createElement('button'); b.className='ch';
     b.innerHTML='<b></b><span></span>';
     b.querySelector('b').textContent=c.name;
-    b.querySelector('span').textContent=c.group||'';
+    b.querySelector('span').textContent=(c.group||'')+(c.note?' — '+c.note:'');
     b.onclick=()=>play(i); box.appendChild(b);
   });
   if(channels.length) play(0);
@@ -49,8 +49,18 @@ async function load(){
 function play(i){
   const c=channels[i], v=document.getElementById('video');
   document.querySelectorAll('.ch').forEach((e,j)=>e.classList.toggle('active',j===i));
-  document.getElementById('now').textContent='الآن: '+c.name;
   if(hls){hls.destroy();hls=null;}
+  if(c.type==='external'){
+    v.pause(); v.removeAttribute('src'); v.load();
+    const now=document.getElementById('now'); now.innerHTML='';
+    now.appendChild(document.createTextNode('الآن: '+c.name+' — '+(c.note||'')+' '));
+    const a=document.createElement('a'); a.href=c.url; a.target='_blank'; a.rel='noopener';
+    a.textContent='افتح البث الرسمي المجاني في ثمانية ↗';
+    a.style.color='#3b82f6'; now.appendChild(a);
+    window.open(c.url,'_blank','noopener');
+    return;
+  }
+  document.getElementById('now').textContent='الآن: '+c.name;
   if(window.Hls && Hls.isSupported()){
     hls=new Hls(); hls.loadSource(c.url); hls.attachMedia(v);
     hls.on(Hls.Events.MANIFEST_PARSED,()=>v.play().catch(()=>{}));
