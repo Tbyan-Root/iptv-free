@@ -1,15 +1,5 @@
 [
  {
-  "name": "Red Bull TV",
-  "group": "رياضية",
-  "categories": [
-   "رياضية"
-  ],
-  "playlist": "playlists/red-bull-tv.m3u",
-  "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-  "verified": true
- },
- {
   "name": "ثمانية",
   "group": "رياضية",
   "categories": [
@@ -223,26 +213,6 @@
   ],
   "playlist": "playlists/bbc-news.m3u",
   "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
-  "verified": true
- },
- {
-  "name": "ABC News Live",
-  "group": "إخبارية",
-  "categories": [
-   "إخبارية"
-  ],
-  "playlist": "playlists/abc-news-live.m3u",
-  "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
-  "verified": true
- },
- {
-  "name": "CGTN",
-  "group": "إخبارية",
-  "categories": [
-   "إخبارية"
-  ],
-  "playlist": "playlists/cgtn.m3u",
-  "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8",
   "verified": true
  },
  {
@@ -646,16 +616,6 @@
   "playlist": "playlists/a-sports.m3u"
  },
  {
-  "name": "Africa 24 Sport",
-  "group": "رياضية",
-  "categories": [
-   "رياضية"
-  ],
-  "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
-  "verified": true,
-  "playlist": "playlists/africa-24-sport.m3u"
- },
- {
   "name": "CBS Sports Golazo Network",
   "group": "رياضية",
   "categories": [
@@ -858,16 +818,6 @@
   "playlist": "playlists/oman-tv-mubashir.m3u"
  },
  {
-  "name": "Palestinetv",
-  "group": "عربية",
-  "categories": [
-   "عربية"
-  ],
-  "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8",
-  "verified": true,
-  "playlist": "playlists/palestinetv.m3u"
- },
- {
   "name": "Qatar Television 2",
   "group": "عربية",
   "categories": [
@@ -969,70 +919,17 @@
   "playlist": "playlists/zee-alwan.m3u"
  },
  {
-  "name": "الكأس 1",
+  "name": "الكأس",
   "group": "رياضية",
   "categories": [
    "رياضية",
    "عربية"
   ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass1mhu/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/1-2-2.m3u"
- },
- {
-  "name": "الكأس 2",
-  "group": "رياضية",
-  "categories": [
-   "رياضية",
-   "عربية"
-  ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass2hef/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/2-2-2.m3u"
- },
- {
-  "name": "الكأس 3",
-  "group": "رياضية",
-  "categories": [
-   "رياضية",
-   "عربية"
-  ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass3vak/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/3.m3u"
- },
- {
-  "name": "الكأس 4",
-  "group": "رياضية",
-  "categories": [
-   "رياضية",
-   "عربية"
-  ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass4cn/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/4.m3u"
- },
- {
-  "name": "الكأس 5",
-  "group": "رياضية",
-  "categories": [
-   "رياضية",
-   "عربية"
-  ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass5nnha/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/5.m3u"
- },
- {
-  "name": "الكأس 6",
-  "group": "رياضية",
-  "categories": [
-   "رياضية",
-   "عربية"
-  ],
-  "url": "https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass6buzat/master.m3u8",
-  "verified": true,
-  "playlist": "playlists/6.m3u"
+  "playlist": "playlists/alkass-external.m3u",
+  "url": "https://play.google.com/store/apps/details?id=com.alkass.sports&hl=ar",
+  "type": "external",
+  "note": "البث الرسمي داخل تطبيق الكأس الرسمي — لا يوجد بث HLS عام شغال حاليًا",
+  "verified": true
  },
  {
   "name": "ON Sport",
